@@ -1,0 +1,3 @@
+D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\model_computer.dir/objects.a
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\model_computer.dir/objects.a @CMakeFiles\model_computer.dir\objects1.rsp
+D:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\model_computer.dir/objects.a -Wl,--no-whole-archive -o model_computer.exe -Wl,--out-implib,libmodel_computer.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\model_computer.dir\linkLibs.rsp
